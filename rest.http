@@ -1,0 +1,10 @@
+GET http://localhost:3000/api?continent=europe&country=norway&is_open_to_public=true
+###
+
+GET http://localhost:3000/api/continent/norway
+###
+
+GET http://localhost:3000/api/country/usa
+###
+
+GET http://localhost:3000/apis
